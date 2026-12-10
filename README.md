@@ -26,6 +26,8 @@ The stand-alone boards don't require any further daughter boards to be plugged i
 including the Companion, the FPGA and a set of useful peripherals already integrated into one single board. These boards are
 also meant to be used as a basis for further designs using a modified set of peripherals or meant to fit certain cases.
 
+  - The [Mini20k](mini20k) is probably the simplest all-in-one MiSTle board possible. It's also based on the the GW2AR-LV18 FPGA
+  is fully compatible with any core developed for the Tang nano 20k
   - The [MiSTeryDev20k](misterydev20k) was the first complete all-in-one MiSTle board. It's based on the the GW2AR-LV18 FPGA
   (the same one as on the Tang Nano 20k) and is fully compatible with any core developed for the Tang nano 20k.
   - The [MiSTle GW3A-LV20 Dev](mistle_gw3a_20) is derived from the [MiSTeryDev20k](misterydev20k) and replaces the GW2AR-LV18 FPGA
