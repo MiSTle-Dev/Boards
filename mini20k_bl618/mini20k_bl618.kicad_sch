@@ -5106,12 +5106,6 @@
 		(uuid "4da7495a-1117-49be-b7fa-88af76a7be80")
 	)
 	(junction
-		(at 73.66 187.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "532bcfc1-5c20-44a1-ab0e-a4588a0e7da4")
-	)
-	(junction
 		(at 96.52 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5470,16 +5464,6 @@
 			(type default)
 		)
 		(uuid "0ed94735-c5c0-4276-b8cf-92c965692063")
-	)
-	(wire
-		(pts
-			(xy 73.66 187.96) (xy 119.38 187.96)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "1183987b-fd41-47a1-a551-1c6403423799")
 	)
 	(wire
 		(pts
@@ -5853,7 +5837,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 187.96) (xy 73.66 187.96)
+			(xy 73.66 187.96) (xy 119.38 187.96)
 		)
 		(stroke
 			(width 0)
@@ -6665,16 +6649,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 186.69) (xy 73.66 187.96)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "e54d9819-a0ef-4bc3-b31b-ead4a44e4f0e")
-	)
-	(wire
-		(pts
 			(xy 71.12 109.22) (xy 81.28 109.22)
 		)
 		(stroke
@@ -6692,16 +6666,6 @@
 			(type default)
 		)
 		(uuid "e985871c-78ff-4939-8c28-f4e9fa8f530f")
-	)
-	(wire
-		(pts
-			(xy 73.66 180.34) (xy 73.66 181.61)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "ea740a70-76bd-4ada-af38-34315a7c0c1b")
 	)
 	(wire
 		(pts
@@ -9404,107 +9368,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 73.66 184.15 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "33deee00-bb44-42b9-9c2c-2e1624350062")
-		(property "Reference" "C7"
-			(at 76.2 181.864 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1uF"
-			(at 76.454 186.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 73.66 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.66 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 73.66 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Comment" "Samsung 25V X5R"
-			(at 73.66 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C52923"
-			(at 73.66 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "66241cf2-87d9-4ace-b51e-cef75026d1a1")
-		)
-		(pin "2"
-			(uuid "129dd5e6-2ad4-4d49-b996-5e87df88cbe6")
-		)
-		(instances
-			(project "mini20k_bl618"
-				(path "/e5a86274-5927-468c-85b3-6e7f59757937"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 73.66 30.48 0)
 		(mirror y)
@@ -9955,7 +9818,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 64.77 187.96 0)
+		(at 73.66 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9965,7 +9828,7 @@
 		(dnp no)
 		(uuid "381f668d-1cc8-44f6-ac09-6993fb20c6d2")
 		(property "Reference" "#FLG0104"
-			(at 64.77 186.055 0)
+			(at 73.66 186.055 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9976,7 +9839,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 65.024 184.404 0)
+			(at 73.914 184.404 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9986,7 +9849,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 187.96 0)
+			(at 73.66 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9996,7 +9859,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 187.96 0)
+			(at 73.66 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10006,7 +9869,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 64.77 187.96 0)
+			(at 73.66 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13963,83 +13826,6 @@
 			(project "mini20k_bl618"
 				(path "/e5a86274-5927-468c-85b3-6e7f59757937"
 					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 153.67 189.865 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dd476d98-894b-4494-921c-a169f61c2c23")
-		(property "Reference" "H2"
-			(at 156.21 188.5949 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 156.21 191.1349 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
-			(at 153.67 189.865 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 153.67 189.865 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 153.67 189.865 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "mini20k_bl618"
-				(path "/e5a86274-5927-468c-85b3-6e7f59757937"
-					(reference "H2")
 					(unit 1)
 				)
 			)

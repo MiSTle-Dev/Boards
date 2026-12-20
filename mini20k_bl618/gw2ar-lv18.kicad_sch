@@ -4592,12 +4592,6 @@
 		(uuid "8096df3f-b8e9-4bfd-94ee-cc87066063cf")
 	)
 	(junction
-		(at 53.34 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "873006be-e8a6-4af0-89e9-2e6a100575dd")
-	)
-	(junction
 		(at 75.565 174.625)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4704,12 +4698,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "de45e922-5568-4ac9-b0b8-2b240a888091")
-	)
-	(junction
-		(at 53.34 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e029bfb8-0a9b-4b62-9a6d-c214a9348bef")
 	)
 	(junction
 		(at 249.555 49.53)
@@ -9710,105 +9698,6 @@
 			(project "mini20k_bl618"
 				(path "/e5a86274-5927-468c-85b3-6e7f59757937/ef9e403c-aef6-4aa7-a59c-ffad9f87f5cd"
 					(reference "C32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 53.34 119.38 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "297bac4a-e682-4729-8adf-7550970d11b1")
-		(property "Reference" "C33"
-			(at 56.388 118.491 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 56.388 120.523 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 53.34 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 53.34 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C1525"
-			(at 53.34 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "73902c49-a20f-49d9-b568-95e0d6dd60d2")
-		)
-		(pin "2"
-			(uuid "cc4b0105-fe97-4308-aca8-66c1d2109289")
-		)
-		(instances
-			(project "misterydev20k"
-				(path "/ba62e47e-9e07-4e97-ab08-24b670d50f97/1ae93680-6377-49c6-a9eb-78c5d0ac1afd"
-					(reference "C50")
-					(unit 1)
-				)
-			)
-			(project "mini20k_bl618"
-				(path "/e5a86274-5927-468c-85b3-6e7f59757937/ef9e403c-aef6-4aa7-a59c-ffad9f87f5cd"
-					(reference "C33")
 					(unit 1)
 				)
 			)
