@@ -22,8 +22,7 @@ The board features:
 - [Bouffalolab BL618](https://aithinker-static.oss-cn-shenzhen.aliyuncs.com/docs/Public%20Document%20Center/WiFi/ai_m61/ChipManual/bl616_bl618_ds_en_2.5_open_.pdf) Microcontroller
   - [Ai-M61-32SU](https://aithinker-static.oss-cn-shenzhen.aliyuncs.com/docs/Public%20Document%20Center/WiFi/ai_m61/Specification/Ai-M61-32SU_V1.1.0%20Specification-20231117.pdf) module (BLOFN8IR4OD)
   - 532 KByte SRAM
-  - ? 4MB external PSRAM 
-  - 8MB external SPI flash
+  - 4MB external PSRAM and 8MB external SPI flash
   - WIFI 6 / BT, requires external IPEX Gen 1 Antenna
   - possible upgrade [BL618DG Ai-M65P-32S](https://docs.ai-thinker.com/en/ai_m65/index.html) (dual core, 5Ghz WIFI)
 - HDMI connector
@@ -39,7 +38,7 @@ The board features:
 - Optional
   - 4 pin grove connector for e.g. [MIDI](https://docs.m5stack.com/en/unit/Unit_MIDI)
   - Buzzer/drive sound connector
-  - MPU UART debug connector
+  - MPU UART debug connector, openOCD JTAG prepared
 
 ## Hardware
 

@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "MiSTle Mini20k - BL618")
-		(date "2026-11-27")
-		(rev "1.1")
+		(date "2026-12-21")
+		(rev "0.0")
 		(company "MiSTle project - Till Harbaum - Stefan Voss")
 		(comment 1 "BL618 FPGA Companion")
 	)
@@ -4993,6 +4993,16 @@
 		)
 		(uuid "3c65ca92-1d85-4566-a8d4-3cc0b5477f25")
 	)
+	(text "openOCD remove\n"
+		(exclude_from_sim no)
+		(at 101.092 89.154 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5e9f805d-9f6f-4006-97ff-3a5487cec019")
+	)
 	(text "pad 42 GPIO2 BOOT"
 		(exclude_from_sim no)
 		(at 30.734 65.024 0)
@@ -5038,12 +5048,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "06966183-c776-4624-9543-081e97c1eb81")
-	)
-	(junction
-		(at 100.33 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0894a8bc-09ee-4f75-9662-572a9084f9a4")
 	)
 	(junction
 		(at 119.38 104.14)
@@ -5246,6 +5250,10 @@
 		(uuid "5c7ee7c5-3ae3-4a2f-bff6-bbc948a37d96")
 	)
 	(no_connect
+		(at 71.12 121.92)
+		(uuid "67b3fede-5425-4b1b-930e-7e8f867468b9")
+	)
+	(no_connect
 		(at 33.02 176.53)
 		(uuid "824387e3-de29-4c16-ac8c-7d92e55acf69")
 	)
@@ -5264,6 +5272,10 @@
 	(no_connect
 		(at 71.12 53.34)
 		(uuid "b163d4c2-4f35-44a1-a7f5-6afcbd4fafff")
+	)
+	(no_connect
+		(at 71.12 119.38)
+		(uuid "bc18f270-7edb-48a9-88fe-f21648286f8e")
 	)
 	(no_connect
 		(at 71.12 35.56)
@@ -5347,7 +5359,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 69.85) (xy 40.64 69.85)
+			(xy 30.48 69.85) (xy 40.64 69.85)
 		)
 		(stroke
 			(width 0)
@@ -5357,7 +5369,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 111.76) (xy 74.93 111.76)
+			(xy 71.12 111.76) (xy 80.01 111.76)
 		)
 		(stroke
 			(width 0)
@@ -5557,16 +5569,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 121.92) (xy 107.95 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2572f1f4-4ecf-4729-9c30-e93e6254d4b7")
-	)
-	(wire
-		(pts
 			(xy 77.47 154.94) (xy 91.44 154.94)
 		)
 		(stroke
@@ -5587,17 +5589,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 121.92) (xy 107.95 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "265ec19a-5fbd-466f-abf2-8c0f72058f9c")
-	)
-	(wire
-		(pts
-			(xy 80.01 111.76) (xy 81.28 111.76)
+			(xy 85.09 111.76) (xy 86.36 111.76)
 		)
 		(stroke
 			(width 0)
@@ -5959,7 +5951,7 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 69.85) (xy 29.21 69.85)
+			(xy 22.86 69.85) (xy 25.4 69.85)
 		)
 		(stroke
 			(width 0)
@@ -6089,6 +6081,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 88.9) (xy 77.47 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7012f4e3-2f76-4c0e-b7c6-e04528fd35d2")
+	)
+	(wire
+		(pts
 			(xy 35.56 146.05) (xy 43.18 146.05)
 		)
 		(stroke
@@ -6139,6 +6141,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 88.9) (xy 86.36 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c490f94-740b-4313-8ccc-2b698cef38e7")
+	)
+	(wire
+		(pts
 			(xy 96.52 180.34) (xy 96.52 181.61)
 		)
 		(stroke
@@ -6156,16 +6168,6 @@
 			(type default)
 		)
 		(uuid "7f9eb383-95cb-4c57-99b1-35ad613d1c2a")
-	)
-	(wire
-		(pts
-			(xy 71.12 88.9) (xy 81.28 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "841b2202-c4fe-427d-8e11-714f2ac90431")
 	)
 	(wire
 		(pts
@@ -6289,16 +6291,6 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 111.76) (xy 100.33 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95b6fd51-d2ff-4fcb-8440-f9f3eb7e60b4")
-	)
-	(wire
-		(pts
 			(xy 200.66 67.31) (xy 203.2 67.31)
 		)
 		(stroke
@@ -6339,7 +6331,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 86.36) (xy 74.93 86.36)
+			(xy 71.12 86.36) (xy 81.28 86.36)
 		)
 		(stroke
 			(width 0)
@@ -6366,16 +6358,6 @@
 			(type default)
 		)
 		(uuid "a26f5df5-b1c1-42f4-9e95-6b1cc036e8ed")
-	)
-	(wire
-		(pts
-			(xy 100.33 119.38) (xy 100.33 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7f7b5a2-b4cd-470e-bf86-ff59676f2897")
 	)
 	(wire
 		(pts
@@ -6459,16 +6441,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 119.38) (xy 100.33 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "befc7a52-fce7-4b6a-bfdd-1ffbbaf3082b")
-	)
-	(wire
-		(pts
 			(xy 71.12 45.72) (xy 80.01 45.72)
 		)
 		(stroke
@@ -6476,16 +6448,6 @@
 			(type default)
 		)
 		(uuid "bf2b4b26-6e33-4665-82af-64f97a3b9cbc")
-	)
-	(wire
-		(pts
-			(xy 107.95 113.03) (xy 107.95 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bfca6902-f9fd-4790-a673-0566abf212a8")
 	)
 	(wire
 		(pts
@@ -6559,7 +6521,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 86.36) (xy 80.01 86.36)
+			(xy 87.63 86.36) (xy 86.36 86.36)
 		)
 		(stroke
 			(width 0)
@@ -6626,16 +6588,6 @@
 			(type default)
 		)
 		(uuid "e1c6de75-6fcd-40d8-b59f-5d00b1e6cf2c")
-	)
-	(wire
-		(pts
-			(xy 107.95 111.76) (xy 100.33 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e213d493-2a21-4878-bafe-8463a58eee60")
 	)
 	(wire
 		(pts
@@ -6807,6 +6759,16 @@
 		)
 		(uuid "fe30a616-b473-4bf8-86f9-f36763bca4e5")
 	)
+	(label "HSD2P"
+		(at 191.77 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "00ca1df2-8883-4ea0-9159-c332d942906f")
+	)
 	(label "SD_DAT3"
 		(at 72.39 78.74 0)
 		(effects
@@ -6816,6 +6778,36 @@
 			(justify left bottom)
 		)
 		(uuid "111bb4ba-febe-4d8a-8000-6b593e565a17")
+	)
+	(label ""
+		(at 76.2 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "24dfffaf-6c4e-4664-9815-459ddd31af85")
+	)
+	(label "_SCK"
+		(at 72.39 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "385bed53-ba07-485c-83bb-7d12550c13e6")
+	)
+	(label ""
+		(at 74.93 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d0bf312-556e-427b-ad67-be612e10917b")
 	)
 	(label "CC1"
 		(at 247.65 33.02 180)
@@ -6836,6 +6828,26 @@
 			(justify right bottom)
 		)
 		(uuid "60df6cf1-6b52-41e0-8651-5a85034d6df9")
+	)
+	(label "HSD1P"
+		(at 193.04 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "74a2422a-6c43-4fa9-ac72-826d2cdfe08b")
+	)
+	(label "UP_"
+		(at 71.12 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "75556c1f-c7e5-4786-9c55-dbbaa57ffd89")
 	)
 	(label "SD_DAT2"
 		(at 72.39 81.28 0)
@@ -6867,25 +6879,75 @@
 		)
 		(uuid "8180d0b0-f7fe-4086-a596-13678be4d00a")
 	)
-	(label "SDA"
-		(at 92.71 121.92 0)
+	(label "_SELECT"
+		(at 31.75 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "8cfdb19b-3d06-45af-9a77-3a3768b0a389")
+		(uuid "8dd341d6-4b49-4e8f-9ac9-9277247c07a3")
 	)
-	(label "SCL"
-		(at 92.71 119.38 0)
+	(label "_TCK"
+		(at 71.12 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "bfcd2526-ed24-47f5-8060-363c2cfb2c42")
+		(uuid "a2834e0a-ae26-4760-81ea-52e7e0c13a78")
+	)
+	(label "HSD1M"
+		(at 193.04 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ab082284-9f05-4491-a493-e89c82e28a3b")
+	)
+	(label "_TDO"
+		(at 71.12 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ba405701-43d9-4ac5-9d69-ef6efd582e8b")
+	)
+	(label "_DOWN"
+		(at 71.12 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0adacf5-cf24-49c7-9739-5012daf5faeb")
+	)
+	(label "_LED"
+		(at 71.12 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc1e84d7-b059-4b15-a3b8-d739b728c186")
+	)
+	(label "HSD2M"
+		(at 191.77 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e2b83383-56c8-4bc8-ad45-fac9bce551f6")
 	)
 	(global_label "DOWN"
 		(shape input)
@@ -7585,7 +7647,7 @@
 	)
 	(global_label "SELECT"
 		(shape input)
-		(at 26.67 69.85 180)
+		(at 22.86 69.85 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7595,7 +7657,7 @@
 		)
 		(uuid "9cbbd264-39b6-4eb0-9f5b-43184cb6f2cb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 16.9116 69.85 0)
+			(at 13.1016 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7657,7 +7719,7 @@
 	)
 	(global_label "SCK"
 		(shape output)
-		(at 81.28 111.76 0)
+		(at 86.36 111.76 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7667,7 +7729,7 @@
 		)
 		(uuid "ade3b49e-b88e-401c-b74a-ad1760387268")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 88.0147 111.76 0)
+			(at 93.0947 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7801,7 +7863,7 @@
 	)
 	(global_label "TDO"
 		(shape input)
-		(at 81.28 88.9 0)
+		(at 86.36 88.9 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7811,7 +7873,7 @@
 		)
 		(uuid "e9168bde-1cf2-4f91-a46d-3ac83f83693d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 87.1791 88.9 0)
+			(at 92.2591 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7969,7 +8031,7 @@
 	)
 	(global_label "TCK"
 		(shape output)
-		(at 82.55 86.36 0)
+		(at 87.63 86.36 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7979,7 +8041,7 @@
 		)
 		(uuid "f6cf9cea-60dc-4764-be57-27e57eaac6a9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 88.3886 86.36 0)
+			(at 93.4686 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8012,96 +8074,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 107.95 115.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "03914437-8813-4399-8135-ca6e61f8823b")
-		(property "Reference" "R52"
-			(at 105.918 115.316 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 110.236 115.316 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 107.95 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 107.95 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 107.95 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C25744"
-			(at 107.95 115.57 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f32b17d4-27d3-4290-b2c0-35fa1ba5b863")
-		)
-		(pin "2"
-			(uuid "82726e03-f09b-4c98-8e0b-95e4a3694d80")
-		)
-		(instances
-			(project "mini20k_bl618"
-				(path "/e5a86274-5927-468c-85b3-6e7f59757937"
-					(reference "R52")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -8257,96 +8229,6 @@
 			(project "mini20k_bl618"
 				(path "/e5a86274-5927-468c-85b3-6e7f59757937"
 					(reference "#PWR0153")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 100.33 115.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "118045bf-a01d-4f6e-81a1-c230911d3448")
-		(property "Reference" "R51"
-			(at 98.298 115.316 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 102.616 115.316 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 100.33 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 100.33 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 100.33 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C25744"
-			(at 100.33 115.57 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2284e8ec-146c-4678-9e9c-1819991da4da")
-		)
-		(pin "2"
-			(uuid "e8d94210-393c-4660-97ce-828c6271243e")
-		)
-		(instances
-			(project "mini20k_bl618"
-				(path "/e5a86274-5927-468c-85b3-6e7f59757937"
-					(reference "R51")
 					(unit 1)
 				)
 			)
@@ -8561,6 +8443,96 @@
 			(project "mini20k_bl618"
 				(path "/e5a86274-5927-468c-85b3-6e7f59757937"
 					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 80.01 88.9 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "176dab13-d410-4db0-a78f-e0a35cc07f5f")
+		(property "Reference" "R46"
+			(at 77.724 87.376 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22"
+			(at 79.756 90.424 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 80.01 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 80.01 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25092"
+			(at 80.01 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06dc14df-9a29-4d4a-981b-e4781338d3eb")
+		)
+		(pin "2"
+			(uuid "2bd8ae22-7a23-4e8c-8fe4-c961ed80af84")
+		)
+		(instances
+			(project "mini20k_bl618"
+				(path "/e5a86274-5927-468c-85b3-6e7f59757937"
+					(reference "R46")
 					(unit 1)
 				)
 			)
@@ -9457,7 +9429,7 @@
 		(dnp no)
 		(uuid "3538a59b-4b68-47c5-a246-1ed3aa3d7aa5")
 		(property "Reference" "R6"
-			(at 79.248 44.196 90)
+			(at 82.296 47.752 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9537,7 +9509,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 31.75 69.85 90)
+		(at 27.94 69.85 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9547,7 +9519,7 @@
 		(dnp no)
 		(uuid "35835234-013c-4680-bcb3-37054643dc04")
 		(property "Reference" "R1"
-			(at 31.75 67.31 90)
+			(at 27.94 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9557,7 +9529,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 34.798 67.31 90)
+			(at 30.988 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9567,7 +9539,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 31.75 69.85 0)
+			(at 27.94 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9578,7 +9550,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 69.85 0)
+			(at 27.94 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9589,7 +9561,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 31.75 69.85 0)
+			(at 27.94 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9600,7 +9572,7 @@
 			)
 		)
 		(property "LCSC Part #" "C11702"
-			(at 31.75 69.85 90)
+			(at 27.94 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11243,7 +11215,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 77.47 86.36 90)
+		(at 83.82 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11253,7 +11225,7 @@
 		(dnp no)
 		(uuid "7fb5d265-248a-4981-bec5-d3bed8c685ed")
 		(property "Reference" "R9"
-			(at 73.66 85.344 90)
+			(at 80.01 85.344 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11263,7 +11235,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 73.406 87.63 90)
+			(at 84.328 87.884 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11273,7 +11245,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 77.47 86.36 0)
+			(at 83.82 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11284,7 +11256,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 86.36 0)
+			(at 83.82 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11295,7 +11267,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 77.47 86.36 0)
+			(at 83.82 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11306,7 +11278,7 @@
 			)
 		)
 		(property "LCSC Part #" "C25092"
-			(at 77.47 86.36 90)
+			(at 83.82 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12172,7 +12144,7 @@
 		(dnp no)
 		(uuid "a8b4fbe0-fc64-48b8-9b51-fb97853f59b2")
 		(property "Reference" "R5"
-			(at 72.898 41.656 90)
+			(at 76.2 41.402 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12538,84 +12510,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 100.33 111.76 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b44b25dc-9d86-4838-bfd3-5520dc3210fe")
-		(property "Reference" "#PWR0155"
-			(at 100.33 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 100.203 107.315 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 100.33 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 100.33 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 100.33 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1a0f38f5-fb8b-49ca-bbd1-6811c3612b2e")
-		)
-		(instances
-			(project "mini20k_bl618"
-				(path "/e5a86274-5927-468c-85b3-6e7f59757937"
-					(reference "#PWR0155")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 139.7 157.48 0)
 		(unit 1)
@@ -12874,7 +12768,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 77.47 111.76 90)
+		(at 82.55 111.76 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12884,7 +12778,7 @@
 		(dnp no)
 		(uuid "bc7f2681-faa5-433c-a7a6-d670ccc0625b")
 		(property "Reference" "R10"
-			(at 73.66 110.744 90)
+			(at 78.74 110.744 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12894,7 +12788,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 73.406 113.03 90)
+			(at 78.486 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12904,7 +12798,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 77.47 111.76 0)
+			(at 82.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12915,7 +12809,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 111.76 0)
+			(at 82.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12926,7 +12820,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 77.47 111.76 0)
+			(at 82.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12937,7 +12831,7 @@
 			)
 		)
 		(property "LCSC Part #" "C25092"
-			(at 77.47 111.76 90)
+			(at 82.55 111.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
