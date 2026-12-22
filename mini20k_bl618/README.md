@@ -8,7 +8,7 @@ This is a minimal yet complete and fully integrated MiSTle board based on the
 [Gowin GW2AR-LV18QN88C8/I7](https://www.gowinsemi.com/en/product/detail/38/) FPGA
 (the same one as on the Tang Nano 20k) and the
 [BL618](https://en.bouffalolab.com/) Microcontroller
-(similar one than on the Tang boards). It runs all the Cores developed for the
+(same as on the Tang boards but more GPIO). It runs all the Cores developed for the
 by the MiSTle project for the Tang Nano 20k including the NanoMig Amiga AGA core and
 the MiSTeryNano Atari STE core.
 
@@ -21,8 +21,8 @@ The board features:
   - 8MB external SPI flash
 - [Bouffalolab BL618](https://aithinker-static.oss-cn-shenzhen.aliyuncs.com/docs/Public%20Document%20Center/WiFi/ai_m61/ChipManual/bl616_bl618_ds_en_2.5_open_.pdf) Microcontroller
   - [Ai-M61-32SU](https://aithinker-static.oss-cn-shenzhen.aliyuncs.com/docs/Public%20Document%20Center/WiFi/ai_m61/Specification/Ai-M61-32SU_V1.1.0%20Specification-20231117.pdf) module (BLOFN8IR4OD)
-  - 532 KByte SRAM
-  - 4MB external PSRAM and 8MB external SPI flash
+  - 532 KByte SRAM and 4MB PSRAM
+  - 8MB external SPI flash
   - WIFI 6 / BT, requires external IPEX Gen 1 Antenna
   - possible upgrade [BL618DG Ai-M65P-32S](https://docs.ai-thinker.com/en/ai_m65/index.html) (dual core, 5Ghz WIFI)
 - HDMI connector
