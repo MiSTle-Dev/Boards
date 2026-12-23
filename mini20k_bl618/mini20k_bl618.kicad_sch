@@ -1170,7 +1170,7 @@
 				(pin unspecified line
 					(at 15.24 46.99 180)
 					(length 2.54)
-					(name "VDD11"
+					(name "exposedPAD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1188,7 +1188,7 @@
 				(pin unspecified line
 					(at -15.24 12.7 0)
 					(length 2.54)
-					(name "42"
+					(name "BOOT_IO2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1206,7 +1206,7 @@
 				(pin unspecified line
 					(at -15.24 10.16 0)
 					(length 2.54)
-					(name "44"
+					(name "VDD11"
 						(effects
 							(font
 								(size 1.27 1.27)
