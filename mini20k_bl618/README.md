@@ -45,6 +45,10 @@ The board features:
 The full schematics are available in KiCAD format and as [PDF]()
 as well as the board design files [PDF]().
 
+The project library tables use KiCad 10's standard symbol libraries and the
+custom libraries in `Libraries/`. The `KICAD10_SYMBOL_DIR` path must point to
+the installed KiCad symbol libraries.
+
 ![PCB Photo](mini20k_bl618.png)
 
 ## Cases
