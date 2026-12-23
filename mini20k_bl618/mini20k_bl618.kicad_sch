@@ -8297,17 +8297,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C502286"
-			(at 30.48 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "4948439a-111b-49f6-bc71-80a3af490e08")
 		)
@@ -8624,7 +8613,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPDT_Shouhan_MSK12C02"
+		(property "Footprint" "Footprints:SW_SPDT_Shouhan_MSK12C02"
 			(at 236.22 25.4 0)
 			(hide yes)
 			(show_name no)

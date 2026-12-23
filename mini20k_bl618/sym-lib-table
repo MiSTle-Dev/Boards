@@ -17,4 +17,5 @@
 	(lib (name "ch334") (type "KiCad") (uri "${KIPRJMOD}/Libraries/ch334.kicad_sym") (options "") (descr ""))
 	(lib (name "gowin") (type "KiCad") (uri "${KIPRJMOD}/Libraries/gowin.kicad_sym") (options "") (descr ""))
 	(lib (name "K1-1508SA-03") (type "KiCad") (uri "${KIPRJMOD}/Libraries/K1-1508SA-03.kicad_sym") (options "") (descr ""))
+	(lib (name "BL618DG") (type "KiCad") (uri "${KIPRJMOD}/Libraries/BL618DG.kicad_sym") (options "") (descr ""))
 )
