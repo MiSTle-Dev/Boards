@@ -5043,16 +5043,6 @@
 		)
 		(uuid "ea9780bc-3f8f-44a9-864c-c3cb0f2823c3")
 	)
-	(text "symbold bug under clarification"
-		(exclude_from_sim no)
-		(at 99.314 35.814 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "eb0934dd-e6dd-40e9-8e79-b555c407317c")
-	)
 	(junction
 		(at 142.24 154.94)
 		(diameter 0)
@@ -10129,7 +10119,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 66.04 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -10173,7 +10163,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C19702"
+		(property "LCSC Part #" "C15525"
 			(at 66.04 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -12028,7 +12018,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 147.32 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -12061,7 +12051,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C14663"
+		(property "LCSC Part #" "C1525"
 			(at 147.32 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -13451,7 +13441,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 72.39 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -13484,7 +13474,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C14663"
+		(property "LCSC Part #" "C1525"
 			(at 72.39 160.02 0)
 			(hide yes)
 			(show_name no)

@@ -13139,7 +13139,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 102.235 177.165 0)
 			(hide yes)
 			(show_name no)
@@ -13172,7 +13172,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C14663"
+		(property "LCSC Part #" "C1525"
 			(at 102.235 177.165 0)
 			(hide yes)
 			(show_name no)
@@ -13514,7 +13514,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 29.845 179.705 0)
 			(hide yes)
 			(show_name no)
@@ -13547,7 +13547,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C14663"
+		(property "LCSC Part #" "C1525"
 			(at 29.845 179.705 0)
 			(hide yes)
 			(show_name no)
@@ -14776,7 +14776,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 23.495 179.705 0)
 			(hide yes)
 			(show_name no)
@@ -14820,7 +14820,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C19702"
+		(property "LCSC Part #" "C15525"
 			(at 23.495 179.705 0)
 			(hide yes)
 			(show_name no)
