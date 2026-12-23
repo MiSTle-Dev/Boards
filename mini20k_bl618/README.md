@@ -23,8 +23,9 @@ The board features:
   - [Ai-M61-32SU](https://aithinker-static.oss-cn-shenzhen.aliyuncs.com/docs/Public%20Document%20Center/WiFi/ai_m61/Specification/Ai-M61-32SU_V1.1.0%20Specification-20231117.pdf) module (BLOFN8IR4OD)
   - 532 KByte SRAM and 4MB PSRAM
   - 8MB external SPI flash
-  - WIFI 6 / BT, requires external IPEX Gen 1 Antenna
-  - possible upgrade [BL618DG Ai-M65P-32S](https://docs.ai-thinker.com/en/ai_m65/index.html) (dual core, 5Ghz WIFI)
+  - WIFI 6 / BT, requires external IPEX gen 1 patch antenna:  
+  <img src="Libraries/antenna.avif" alt="IPEX Gen 1 antenna" width="20%">
+- USB 2.0 HS multiplexed in between USB-C connector for programming and USB-Hub
 - HDMI connector
 - 4 port USB hub providing four USB-A peripheral connectors
 - Micro SD card slot
@@ -38,7 +39,7 @@ The board features:
 - Optional
   - 4 pin grove connector for e.g. [MIDI](https://docs.m5stack.com/en/unit/Unit_MIDI)
   - Buzzer/drive sound connector
-  - MPU UART debug connector, openOCD JTAG prepared
+  - MPU UART debug connector (openOCD JTAG prepared)
 
 ## Hardware
 
