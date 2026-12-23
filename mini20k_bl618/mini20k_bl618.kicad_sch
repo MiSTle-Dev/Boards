@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "MiSTle Mini20k - BL618")
-		(date "2026-12-21")
-		(rev "0.0")
+		(date "2026-12-23")
+		(rev "0.1")
 		(company "MiSTle project - Till Harbaum - Stefan Voss")
 		(comment 1 "BL618 FPGA Companion")
 	)
